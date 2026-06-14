@@ -10,7 +10,7 @@ def get_data():
 
     while True:
         try:
-            total_courses = int(input("Enter the total number of courses you offer: \n"))
+            total_courses = int(input("Enter the total number of courses you offer: "))
             if total_courses <= 0:
                 print("Total number of courses can't be zero or lesser, try again.\n")
                 continue
@@ -24,7 +24,7 @@ def get_data():
     for courses in range(total_courses):
         while True:
             try:
-                ask1 = float(input("Enter a course grade point: \n"))
+                ask1 = float(input("Enter a course grade point: "))
                 if ask1 <= 0:
                     print("Grade point can't be zero or lesser, try again.\n")
                     continue 
@@ -34,7 +34,7 @@ def get_data():
                 print("NOTE: The grade point should be a positive decimal number. \n")
                 
             try:
-                ask2 = int(input("Enter the respective credit hour(s): \n"))
+                ask2 = int(input("Enter the respective credit hour(s): "))
                 if ask2 <= 0:
                     print("Invalid credit hour(s), enter positive integers only: try again.\n")
                     continue
@@ -62,9 +62,11 @@ print("\n")
     # RESULTS PRESENTATION.
 
 def main():
-    print("<<<<<< RESULTS >>>>>>\n")
+    
     grade_points, credit_hours = get_data()    
     total_credit_hours, cgpa_calc = cgpa_calculation(grade_points, credit_hours)
+    print("\n")
+    print("<<<<<<<<<< RESULTS >>>>>>>>>>\n")
     print(f"Total credit hours: {total_credit_hours}")
     print(f"CGPA: {cgpa_calc}")
 
